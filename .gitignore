@@ -1,0 +1,37 @@
+# Environment and secret files
+.env
+.env.*
+!.env.example
+*.local
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# CodeIgniter runtime files
+application/cache/*
+!application/cache/index.html
+!application/cache/sessions/
+application/cache/sessions/*
+!application/cache/sessions/.gitkeep
+application/logs/*
+!application/logs/index.html
+
+# Generated uploads. Seed SVG product assets are kept for the demo database.
+assets/uploads/*
+!assets/uploads/products/
+assets/uploads/products/*
+!assets/uploads/products/*.svg
+
+# Local tooling and OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.bak
+*.log
+*.tmp

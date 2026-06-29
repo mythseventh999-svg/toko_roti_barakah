@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 720" role="img" aria-labelledby="title desc">
+  <title id="title">Display roti segar</title>
+  <desc id="desc">Ilustrasi roti, croissant, dan pastry segar di meja bakery.</desc>
+  <rect width="900" height="720" fill="#fff7e8"/>
+  <rect y="510" width="900" height="210" fill="#e9d8b8"/>
+  <circle cx="720" cy="120" r="76" fill="#d6a84f" opacity=".38"/>
+  <circle cx="160" cy="130" r="120" fill="#d7e9d8" opacity=".65"/>
+  <ellipse cx="448" cy="505" rx="330" ry="68" fill="#b98552" opacity=".24"/>
+  <path d="M165 510c48-120 508-120 566 0 22 45-40 86-282 86S145 550 165 510Z" fill="#8d5726"/>
+  <path d="M204 487c52-96 426-100 492 0 25 38-18 72-246 72s-266-35-246-72Z" fill="#c47a32"/>
+  <g stroke="#8f5624" stroke-linecap="round" stroke-width="9" opacity=".42">
+    <path d="M283 482c52-34 112-49 181-47"/>
+    <path d="M397 468c68-35 139-38 211-9"/>
+    <path d="M258 526c125 33 260 37 405 9"/>
+  </g>
+  <g>
+    <path d="M230 378c-20-74 58-143 120-96 40-67 139-47 153 31 59-20 111 28 94 91-20 74-341 80-367-26Z" fill="#f3bd67"/>
+    <path d="M249 382c-12-49 47-99 94-58 34-55 115-39 125 24 51-19 87 22 72 66-50 27-243 24-291-32Z" fill="#ffd88d"/>
+    <g fill="none" stroke="#ad6c2d" stroke-linecap="round" stroke-width="8" opacity=".55">
+      <path d="M333 318c9 54-9 89-54 105"/>
+      <path d="M454 335c-6 47-30 79-73 97"/>
+      <path d="M539 393c-31 18-74 28-127 30"/>
+    </g>
+  </g>
+  <g transform="translate(515 315)">
+    <path d="M0 82C20 8 114-36 170 42c58-15 97 42 65 92-37 58-249 37-235-52Z" fill="#f0a94d"/>
+    <path d="M20 84c24-53 94-82 137-25 43-12 72 29 49 64-43 23-144 20-186-39Z" fill="#f7ca82"/>
+    <path d="M79 31c14 41 3 77-32 107M143 55c-5 39-27 67-66 82" fill="none" stroke="#9b5b24" stroke-linecap="round" stroke-width="8" opacity=".5"/>
+  </g>
+  <g transform="translate(167 455)">
+    <circle cx="0" cy="0" r="45" fill="#6b351c"/>
+    <circle cx="0" cy="0" r="30" fill="#c8843f"/>
+    <circle cx="0" cy="0" r="13" fill="#fff7e8"/>
+  </g>
+  <g transform="translate(730 470)">
+    <circle cx="0" cy="0" r="42" fill="#6b351c"/>
+    <circle cx="0" cy="0" r="28" fill="#c8843f"/>
+    <circle cx="0" cy="0" r="12" fill="#fff7e8"/>
+  </g>
+</svg>
